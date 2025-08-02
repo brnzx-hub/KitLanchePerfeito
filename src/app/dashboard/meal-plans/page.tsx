@@ -47,7 +47,7 @@ export default function MealPlansPage() {
               Voltar
             </Link>
           </Button>
-          <h1 className="font-headline text-4xl">Cardápios Prontos</h1>
+          <h1 className="font-headline text-4xl">140 Receitas</h1>
           <p className="text-muted-foreground mt-2">Planos semanais para facilitar sua vida.</p>
         </div>
         <Button>

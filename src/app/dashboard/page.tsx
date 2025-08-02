@@ -4,7 +4,7 @@ import UpdateBanner from '@/components/dashboard/update-banner';
 
 const features = [
   {
-    title: 'Cardápios Prontos',
+    title: '140 Receitas',
     href: '/dashboard/meal-plans',
     icon: <ShoppingBasket className="h-8 w-8" />,
   },
