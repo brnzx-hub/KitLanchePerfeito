@@ -6,7 +6,7 @@ const Logo = () => {
     <Link href="/dashboard" className="flex items-center gap-2">
       <Box className="h-8 w-8 text-primary" />
       <span className="font-headline text-xl text-foreground">
-        Lunchbox Bliss
+        Lanche Perfeito
       </span>
     </Link>
   );

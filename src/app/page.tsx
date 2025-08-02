@@ -12,7 +12,7 @@ export default function WelcomePage() {
             <Logo />
           </div>
           <h1 className="font-headline text-3xl text-primary">
-            Bem-vindo(a) ao Kit Lanche Perfeito 🍎
+            Bem-vindo(a) ao Lanche Perfeito 🍎
           </h1>
           <p className="text-muted-foreground">
             Sua nova rotina começa agora: lancheiras organizadas, saudáveis e irresistíveis.

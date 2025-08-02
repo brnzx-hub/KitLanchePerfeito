@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster"
 
 export const metadata: Metadata = {
-  title: 'Lunchbox Bliss',
+  title: 'Lanche Perfeito',
   description: 'Sua nova rotina começa agora: lancheiras organizadas, saudáveis e irresistíveis.',
 };
 
