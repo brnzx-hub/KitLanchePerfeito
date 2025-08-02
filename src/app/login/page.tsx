@@ -35,7 +35,7 @@ export default function LoginPage() {
 
   function onSubmit(values: z.infer<typeof formSchema>) {
     // Mock Firebase auth
-    if (values.email && values.password) {
+    if (values.email === 'cliente955@gmail.com' && values.password === 'cliente955') {
       toast({
         title: 'Login bem-sucedido!',
         description: 'Redirecionando para o painel...',
