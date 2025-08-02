@@ -1,4 +1,4 @@
-import { ArrowLeft, Heart, CheckCircle2 } from 'lucide-react';
+import { ArrowLeft, Heart, CheckCircle2, ShoppingCart } from 'lucide-react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
@@ -49,6 +49,33 @@ export default function HealthyTreatsPage() {
       </Button>
       <h1 className="font-headline text-4xl">Docinhos Saudáveis</h1>
       <p className="text-muted-foreground mt-2 mb-8">Opções deliciosas para festas e ocasiões especiais.</p>
+
+      <Card className="mb-8 card-shadow bg-accent/50 border-accent">
+        <CardContent className="p-6 flex flex-col md:flex-row items-center gap-6 text-center md:text-left">
+          <div className="flex-shrink-0">
+            <Image 
+              src="https://placehold.co/200x250.png"
+              alt="Ebook de Festas"
+              width={150}
+              height={188}
+              className="rounded-md shadow-lg"
+              data-ai-hint="dessert recipe book"
+            />
+          </div>
+          <div className="flex-grow">
+            <h2 className="font-headline text-2xl text-primary mb-2">✨ Oferta Especial: Ebook de Festas!</h2>
+            <p className="text-foreground/90 mb-4 max-w-2xl">
+              Leve agora um ebook exclusivo com 30 receitas de bolos e doces para festas de aniversário, com opções sem glúten e sem lactose. Surpreenda seus convidados!
+            </p>
+            <Button size="lg" asChild>
+              <Link href="/link-para-seu-produto">
+                <ShoppingCart className="mr-2 h-5 w-5" />
+                Quero o Ebook de Festas Agora!
+              </Link>
+            </Button>
+          </div>
+        </CardContent>
+      </Card>
 
       <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
         {treats.map((treat, index) => (
