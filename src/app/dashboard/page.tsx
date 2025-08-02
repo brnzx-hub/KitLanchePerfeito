@@ -33,8 +33,8 @@ const features = [
 export default function DashboardPage() {
   return (
     <div className="container py-8">
-      <h1 className="font-headline text-4xl mb-2">Olá, Aluna! 👋</h1>
-      <p className="text-muted-foreground mb-8 text-lg">O que vamos preparar hoje?</p>
+      <h1 className="font-headline text-4xl mb-2">O que vamos preparar hoje?</h1>
+      <p className="text-muted-foreground mb-8 text-lg">Selecione uma das opções abaixo para começar.</p>
       
       <UpdateBanner />
 
