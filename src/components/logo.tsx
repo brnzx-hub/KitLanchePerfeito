@@ -1,0 +1,15 @@
+import { Box } from 'lucide-react';
+import Link from 'next/link';
+
+const Logo = () => {
+  return (
+    <Link href="/dashboard" className="flex items-center gap-2">
+      <Box className="h-8 w-8 text-primary" />
+      <span className="font-headline text-xl text-foreground">
+        Lunchbox Bliss
+      </span>
+    </Link>
+  );
+};
+
+export default Logo;
