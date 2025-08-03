@@ -62,7 +62,7 @@ export default function MealPlansPage() {
           </div>
           
           <Button size="lg" asChild>
-            <Link href="/path-to-your/ebook.pdf" target="_blank">
+            <Link href="https://drive.google.com/drive/folders/1zNcHt93i_p4gp9oIfusd3JIvFar_nth2?usp=sharing" target="_blank">
               <Download className="mr-2 h-5 w-5" />
               Baixar Ebook de Receitas (PDF)
             </Link>
