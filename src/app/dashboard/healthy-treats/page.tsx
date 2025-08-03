@@ -52,16 +52,6 @@ export default function HealthyTreatsPage() {
 
       <Card className="mb-8 card-shadow bg-accent/50 border-accent">
         <CardContent className="p-6 flex flex-col md:flex-row items-center gap-6 text-center md:text-left">
-          <div className="flex-shrink-0">
-            <Image 
-              src="https://placehold.co/200x250.png"
-              alt="Ebook de Festas"
-              width={150}
-              height={188}
-              className="rounded-md shadow-lg"
-              data-ai-hint="dessert recipe book"
-            />
-          </div>
           <div className="flex-grow">
             <h2 className="font-headline text-2xl text-primary mb-2">✨ Oferta Especial: Ebook de Festas!</h2>
             <p className="text-foreground/90 mb-4 max-w-2xl">
