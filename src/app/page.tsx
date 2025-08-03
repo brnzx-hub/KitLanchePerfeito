@@ -22,9 +22,6 @@ export default function WelcomePage() {
           <Button asChild size="lg">
             <Link href="/login">Entrar com Email</Link>
           </Button>
-          <Button asChild variant="outline" size="lg">
-            <Link href="/signup">Criar Conta</Link>
-          </Button>
         </CardContent>
       </Card>
     </div>
