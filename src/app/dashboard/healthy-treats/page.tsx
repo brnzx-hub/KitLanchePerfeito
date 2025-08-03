@@ -22,7 +22,7 @@ export default function HealthyTreatsPage() {
         <Card className="w-full max-w-2xl card-shadow overflow-hidden">
           <CardHeader className="p-0">
             <Image 
-              src="https://placehold.co/600x400.png" 
+              src="https://i.imgur.com/SEgWv5S.png" 
               alt="Docinhos Saudáveis" 
               width={600} 
               height={400} 
