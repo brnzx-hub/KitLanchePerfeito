@@ -1,3 +1,5 @@
+'use client';
+
 import { ArrowLeft, Zap, ShoppingCart, Users, Leaf, CookingPot } from 'lucide-react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';

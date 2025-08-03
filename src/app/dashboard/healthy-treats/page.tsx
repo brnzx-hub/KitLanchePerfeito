@@ -1,3 +1,5 @@
+'use client';
+
 import { ArrowLeft, Heart, CheckCircle2, ShoppingCart } from 'lucide-react';
 import Link from 'next/link';
 import Image from 'next/image';
