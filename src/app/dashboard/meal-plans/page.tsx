@@ -45,14 +45,6 @@ export default function MealPlansPage() {
 
       <Card className="card-shadow">
         <CardContent className="p-8 text-center flex flex-col items-center">
-          <Image 
-            src="https://placehold.co/300x400.png" 
-            alt="Capa do Ebook" 
-            width={300} 
-            height={400} 
-            className="rounded-lg mb-6 shadow-lg"
-            data-ai-hint="recipe book cover"
-          />
           <h2 className="font-headline text-2xl mb-2">Ebook Lanche Perfeito</h2>
           <p className="text-muted-foreground max-w-xl mx-auto mb-6">
             Todas as 140 receitas, dicas de congelamento, substituições e muito mais, compilado em um único lugar para você. Veja os módulos abaixo:
