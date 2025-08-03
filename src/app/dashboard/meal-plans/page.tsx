@@ -1,8 +1,31 @@
-import { ArrowLeft, Download } from 'lucide-react';
+import { ArrowLeft, Download, ChevronsRight, Leaf, Sandwich, Carrot, Milk, Soup } from 'lucide-react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { Card, CardContent } from '@/components/ui/card';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import Image from 'next/image';
+
+const modules = [
+    {
+        title: 'Módulo 1 – Pães e Bolinhos Saudáveis',
+        icon: <Sandwich className="h-6 w-6 text-primary" />,
+    },
+    {
+        title: 'Módulo 2 – Snacks Salgados Saudáveis',
+        icon: <Soup className="h-6 w-6 text-primary" />,
+    },
+    {
+        title: 'Módulo 3 – Frutas Divertidas',
+        icon: <Leaf className="h-6 w-6 text-primary" />,
+    },
+    {
+        title: 'Módulo 4 – Pastinhas e Cremes',
+        icon: <Carrot className="h-6 w-6 text-primary" />,
+    },
+    {
+        title: 'Módulo 5 – Bebidas Saudáveis',
+        icon: <Milk className="h-6 w-6 text-primary" />,
+    },
+];
 
 export default function MealPlansPage() {
   return (
@@ -31,9 +54,21 @@ export default function MealPlansPage() {
             data-ai-hint="recipe book cover"
           />
           <h2 className="font-headline text-2xl mb-2">Ebook Lanche Perfeito</h2>
-          <p className="text-muted-foreground max-w-md mx-auto mb-6">
-            Todas as 140 receitas, dicas de congelamento, substituições e muito mais, compilado em um único lugar para você.
+          <p className="text-muted-foreground max-w-xl mx-auto mb-6">
+            Todas as 140 receitas, dicas de congelamento, substituições e muito mais, compilado em um único lugar para você. Veja os módulos abaixo:
           </p>
+
+          <div className="w-full max-w-md mx-auto text-left mb-8">
+            <ul className="space-y-3">
+                {modules.map((module) => (
+                    <li key={module.title} className="flex items-center gap-4 p-3 bg-background rounded-lg">
+                        {module.icon}
+                        <span className="font-medium">{module.title}</span>
+                    </li>
+                ))}
+            </ul>
+          </div>
+          
           <Button size="lg" asChild>
             <Link href="/path-to-your/ebook.pdf" target="_blank">
               <Download className="mr-2 h-5 w-5" />
