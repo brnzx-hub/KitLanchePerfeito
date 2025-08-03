@@ -1,11 +1,31 @@
-import { ShoppingBasket, Snowflake, Replace, CakeSlice, Lightbulb } from 'lucide-react';
+import { Snowflake, Replace, CakeSlice, Lightbulb, Sandwich, Soup, Apple, Carrot, Milk } from 'lucide-react';
 import FeatureCard from '@/components/dashboard/feature-card';
 
 const features = [
   {
-    title: '140 Receitas',
-    href: '/dashboard/meal-plans',
-    icon: <ShoppingBasket className="h-8 w-8" />,
+    title: 'Pães e Bolinhos',
+    href: '/dashboard/module-breads',
+    icon: <Sandwich className="h-8 w-8" />,
+  },
+  {
+    title: 'Snacks Salgados',
+    href: '/dashboard/module-snacks',
+    icon: <Soup className="h-8 w-8" />,
+  },
+  {
+    title: 'Frutas Divertidas',
+    href: '/dashboard/module-fruits',
+    icon: <Apple className="h-8 w-8" />,
+  },
+  {
+    title: 'Pastinhas e Cremes',
+    href: '/dashboard/module-pastes',
+    icon: <Carrot className="h-8 w-8" />,
+  },
+  {
+    title: 'Bebidas Saudáveis',
+    href: '/dashboard/module-drinks',
+    icon: <Milk className="h-8 w-8" />,
   },
   {
     title: 'Congelamento Inteligente',
