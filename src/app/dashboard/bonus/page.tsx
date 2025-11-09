@@ -47,7 +47,7 @@ export default function BonusPage() {
                 </div>
                 <Button asChild size="lg">
                     {/* TODO: Add your download link */}
-                    <Link href="#" target="_blank">
+                    <Link href="https://drive.google.com/drive/folders/1gr21Md0UdzKGUHu3UpGR1h7gSQQB510l?usp=sharing" target="_blank">
                         <Download className="mr-2 h-5 w-5" />
                         Baixar Pacote de Bônus (PDF)
                     </Link>
