@@ -1,4 +1,4 @@
-import { Snowflake, Replace, CakeSlice, Lightbulb, Sandwich, Soup, Apple, Carrot, Milk, BookOpen } from 'lucide-react';
+import { Snowflake, Replace, CakeSlice, Lightbulb, BookOpen, Gift } from 'lucide-react';
 import FeatureCard from '@/components/dashboard/feature-card';
 
 const features = [
@@ -23,6 +23,11 @@ const features = [
     icon: <CakeSlice className="h-8 w-8" />,
   },
   {
+    title: 'Bônus Exclusivos',
+    href: '/dashboard/bonus',
+    icon: <Gift className="h-8 w-8" />,
+  },
+  {
     title: 'Dicas & Truques',
     href: '/dashboard/tips',
     icon: <Lightbulb className="h-8 w-8" />,
@@ -35,7 +40,7 @@ export default function DashboardPage() {
       <h1 className="font-headline text-4xl mb-2">O que vamos preparar hoje?</h1>
       <p className="text-muted-foreground mb-8 text-lg">Selecione uma das opções abaixo para começar.</p>
       
-      <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+      <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {features.map((feature) => (
           <FeatureCard key={feature.title} {...feature} />
         ))}
