@@ -6,21 +6,9 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 
 const bonusItems = [
-    {
-        title: 'Códigos do Paladar Infantil',
-        description: 'Entenda os segredos por trás das preferências alimentares das crianças.',
-        href: '#', // TODO: Add your download link
-    },
-    {
-        title: 'Como Fazer Seu Filho Comer Saudável Sem Briga',
-        description: 'Técnicas e estratégias para refeições mais tranquilas e nutritivas.',
-        href: '#', // TODO: Add your download link
-    },
-    {
-        title: 'Crianças e Açúcar: O Que Ninguém Te Conta',
-        description: 'Um guia essencial sobre os impactos do açúcar e como lidar com ele.',
-        href: '#', // TODO: Add your download link
-    },
+    'Códigos do Paladar Infantil',
+    'Como Fazer Seu Filho Comer Saudável Sem Briga',
+    'Crianças e Açúcar: O Que Ninguém Te Conta',
 ];
 
 export default function BonusPage() {
@@ -39,28 +27,33 @@ export default function BonusPage() {
         </div>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-        {bonusItems.map((item) => (
-            <Card key={item.title} className="card-shadow flex flex-col">
-                <CardHeader>
-                    <div className="flex items-center gap-4 mb-4">
-                        <div className="bg-primary/10 p-3 rounded-full">
-                           <Gift className="h-6 w-6 text-primary" />
-                        </div>
-                        <CardTitle className="font-headline text-xl leading-tight">{item.title}</CardTitle>
-                    </div>
-                </CardHeader>
-                <CardContent className="flex-grow flex flex-col justify-between">
-                    <CardDescription className="mb-6">{item.description}</CardDescription>
-                    <Button asChild className="mt-auto">
-                        <Link href={item.href} target="_blank">
+      <div className="flex justify-center">
+        <Card className="w-full max-w-2xl card-shadow">
+            <CardHeader className="text-center">
+                <div className="mx-auto bg-primary/10 p-4 rounded-full w-fit mb-4">
+                   <Gift className="h-8 w-8 text-primary" />
+                </div>
+                <CardTitle className="font-headline text-2xl">Pacote de Bônus Completo</CardTitle>
+                <CardDescription>Acesse os 3 guias essenciais em um único download para transformar a alimentação do seu filho.</CardDescription>
+            </CardHeader>
+            <CardContent className="flex flex-col items-center">
+                <div className="bg-background rounded-lg p-6 w-full max-w-md mb-6">
+                    <h3 className="font-semibold text-lg mb-3 text-center">Neste pacote você encontrará:</h3>
+                    <ul className="space-y-2 list-disc pl-5 text-muted-foreground">
+                        {bonusItems.map((item) => (
+                            <li key={item}>{item}</li>
+                        ))}
+                    </ul>
+                </div>
+                <Button asChild size="lg">
+                    {/* TODO: Add your download link */}
+                    <Link href="#" target="_blank">
                         <Download className="mr-2 h-5 w-5" />
-                        Baixar Bônus
-                        </Link>
-                    </Button>
-                </CardContent>
-            </Card>
-        ))}
+                        Baixar Pacote de Bônus (PDF)
+                    </Link>
+                </Button>
+            </CardContent>
+        </Card>
       </div>
     </div>
   );
